@@ -62,3 +62,4 @@ Set your workspace on a fast drive and raise the heap in eclipse.ini on day one.
 Eclipse and Java are trademarks of their respective owners. Eclipse Jee 2024 12 is distributed by the Eclipse Foundation and its contributors, and this page is an independent write-up, not an official vendor publication.
 
 <!-- m:7bff13862c -->
+
